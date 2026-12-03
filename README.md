@@ -90,6 +90,7 @@ and Other.
 | `pnpm build`     | Production build.                                 |
 | `pnpm start`     | Serve the production build.                       |
 | `pnpm lint`      | Run ESLint.                                       |
+| `pnpm test:db`   | Run the database-rule checks on a throwaway DB.   |
 | `pnpm db:migrate`| Create/apply Prisma migrations in development.    |
 | `pnpm db:seed`   | Insert the default categories (safe to re-run).   |
 | `pnpm db:studio` | Open Prisma Studio to browse the database.        |
